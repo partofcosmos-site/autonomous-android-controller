@@ -24,7 +24,7 @@ Traditional mobile automation frameworks suffer from severe platform constraints
 
 ## Core Features & Key Innovations
 
-* **Rootless Privilege Escalation (UID 2000):** Leverages Shizuku (`/system/bin/rish`) over local TLS loopback (Android 11+) to execute privileged system commands with sub-5ms latency while keeping device integrity, warranty bits (`0x0`), and banking applications completely intact.
+* **Rootless Privilege Escalation (UID 2000):** Uses Shizuku (`/system/bin/rish`) over local TLS loopback (Android 11+) to execute privileged system commands with sub-5ms latency while keeping device integrity, warranty bits (`0x0`), and banking applications completely intact.
 * **Closed-Loop ReAct Self-Verification & Healing:** Operates on an autonomous *Observe $\rightarrow$ Plan $\rightarrow$ Act $\rightarrow$ Settle (1.2s) $\rightarrow$ Verify $\rightarrow$ Self-Diagnose $\rightarrow$ Corrective Actuation* cycle. Before/after UI hierarchies, foreground activities, and hardware states are evaluated by an LLM diagnostician; unexpected soft keyboards or modal popups are autonomously dismissed with corrective actions.
 * **19-Key Multi-Provider Failover Vault:** Eliminates rate limits (HTTP 429), quota depletion (HTTP 402), and model retirements via automated round-robin rotation and cross-tier cascading across 19 independent developer keys in 3 distinct tiers.
 * **Samsung OneUI Hardware Control:** Specifically tuned for the **Samsung Galaxy M56 (`SM-M566B`)**, solving discrete 15-step audio stream quantization (`cmd media_session volume --stream 3 --set <idx>`), media session dual-dispatch (Play/Pause/Next/Prev), and screen brightness adjustments without floating UI overlay obstruction.
